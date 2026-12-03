@@ -244,3 +244,5 @@ Read the FAQ
 Use our support systems
 - If you have any questions not handled by this document or the FAQ you can reach us through [se7enx.com](https://se7enx.com)
 - If you find a bug or defect, please report it to the [Exponential Query Translator: Issue Tracker](https://github.com/se7enxweb/expquery_translator/issues)
+
+**Official status:** Officially Supported for Exponential 6.
